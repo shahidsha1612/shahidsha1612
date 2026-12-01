@@ -65,7 +65,7 @@ I bridge the gap between the boardroom and the codebase, testing whether control
 |---|---|
 | 🏅 | Built the ISMS for a **UK defence supply chain manufacturer** and took them through to **ISO/IEC 27001 certification** |
 | 🔐 | ISO/IEC 27001:2022 ISMS delivery across **7 concurrent client engagements** |
-| 🧭 | Led **30+ internal audits** and supported **~60 external audits**, including one programme spanning 8 departments end to end |
+| 🧭 | Led **30+ internal and external audits**, including one programme spanning 8 departments end to end |
 | 📊 | Mapped **85 SoA controls to 76 live risk entries** with a programmatic validation gate for certification-ready traceability |
 | 🛡️ | **NIST SP 800-171** gap analysis (110 controls) for a defence supply chain manufacturer, supporting CMMC readiness |
 | 📣 | Ran a **security awareness campaign across 7 UK locations**, with phishing simulations, training videos and a monthly security newsletter |
